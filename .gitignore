@@ -1,0 +1,22 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies and builds
+node_modules
+dist
+dist-ssr
+dist-release
+release
+src-tauri/target
+
+# Local SQLite test files
+*.db
+*.db-shm
+*.db-wal
+
+# Editor
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
